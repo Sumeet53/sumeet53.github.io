@@ -176,7 +176,7 @@
                         <button onclick="showTab('school-tasks')" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors">
                             About School Tasks
                         </button>
-                        <a href="https://opallunalabs.in/School-Tasks/index.html" target="_blank" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
+                        <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
                             <span>Visit School Tasks</span>
                             <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                         </a>
@@ -193,7 +193,7 @@
                         <button onclick="showTab('machine-track')" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors">
                             About Machine Track
                         </button>
-                        <a href="https://opallunalabs.in/Machine-Track/index.html" target="_blank" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
+                        <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
                             <span>Visit Machine Track</span>
                             <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                         </a>
@@ -221,13 +221,13 @@
             <div class="space-y-4">
                 <div class="flex items-center justify-between">
                     <h3 class="font-heading font-semibold text-lg text-slate-800">Interactive Preview</h3>
-                    <a href="https://opallunalabs.in/School-Tasks/index.html" target="_blank" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors flex items-center gap-2 shadow-sm">
+                    <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors flex items-center gap-2 shadow-sm">
                         <span>Visit School Tasks</span>
                         <i class="fa-solid fa-external-link text-xs"></i>
                     </a>
                 </div>
                 <div class="w-full h-[600px] rounded-3xl overflow-hidden border border-slate-200/80 bg-white shadow-sm">
-                    <iframe src="https://opallunalabs.in/School-Tasks/index.html" class="w-full h-full border-0" title="School Tasks Web Application"></iframe>
+                    <iframe src="https://schooltasks.opallunalabs.in/" class="w-full h-full border-0" title="School Tasks Web Application"></iframe>
                 </div>
             </div>
         </div>
@@ -251,13 +251,13 @@
             <div class="space-y-4">
                 <div class="flex items-center justify-between">
                     <h3 class="font-heading font-semibold text-lg text-slate-800">Interactive Preview</h3>
-                    <a href="https://opallunalabs.in/Machine-Track/index.html" target="_blank" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors flex items-center gap-2 shadow-sm">
+                    <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors flex items-center gap-2 shadow-sm">
                         <span>Visit Machine Track</span>
                         <i class="fa-solid fa-external-link text-xs"></i>
                     </a>
                 </div>
                 <div class="w-full h-[600px] rounded-3xl overflow-hidden border border-slate-200/80 bg-white shadow-sm">
-                    <iframe src="https://opallunalabs.in/Machine-Track/index.html" class="w-full h-full border-0" title="Machine Track Web Application"></iframe>
+                    <iframe src="https://machinetrack.opallunalabs.in/" class="w-full h-full border-0" title="Machine Track Web Application"></iframe>
                 </div>
             </div>
         </div>
@@ -273,53 +273,6 @@
     </footer>
 
     <!-- INTERACTION & ANIMATION SCRIPTS -->
-    <script>
-        // Set dynamic copyright year safely
-        document.addEventListener('DOMContentLoaded', () => {
-            const yearElem = document.getElementById('year');
-            if (yearElem) {
-                yearElem.textContent = new Date().getFullYear();
-            }
-        });
-
-        // Tab Switching Logic
-        function showTab(tabId) {
-            // Hide all tab containers
-            ['home', 'school-tasks', 'machine-track'].forEach(id => {
-                const tab = document.getElementById(`tab-${id}`);
-                const navBtn = document.getElementById(`nav-${id}`);
-                if (tab) tab.classList.add('hidden');
-                if (navBtn) navBtn.classList.remove('nav-btn-active');
-            });
-
-            // Show selected container
-            const activeTab = document.getElementById(`tab-${tabId}`);
-            const activeNavBtn = document.getElementById(`nav-${tabId}`);
-            if (activeTab) activeTab.classList.remove('hidden');
-            if (activeNavBtn) activeNavBtn.classList.add('nav-btn-active');
-
-            // Smooth scroll up on tab change
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        // Scroll Intersection Observer for smooth Fade-in
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px',
-            threshold: 0.15
-        };
-
-        const observer = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.fade-in-section').forEach(section => {
-            observer.observe(section);
-        });
-    </script>
+    <script src="app.js"></script>
 </body>
 </html>

@@ -106,7 +106,6 @@
     </script>
 
     <style>
-        /* Subtle Canvas/CSS Gradient Background Animation */
         @keyframes subtleGradient {
             0% { background-position: 0% 50%; }
             50% { background-position: 100% 50%; }
@@ -119,7 +118,6 @@
             animation: subtleGradient 16s ease infinite;
         }
 
-        /* Fade into existence animation */
         .fade-in-section {
             opacity: 0;
             transform: translateY(30px);
@@ -132,7 +130,6 @@
             transform: translateY(0);
         }
 
-        /* Nav active outline style & hover animation */
         .nav-btn {
             transition: transform 0.2s ease, color 0.2s ease, outline 0.2s ease;
         }
@@ -157,17 +154,12 @@
             
             <!-- Brand Logo / Name -->
             <button onclick="showTab('home')" class="flex items-center gap-3 text-left">
-                <!-- Embedded Inline Saturn SVG Logo -->
                 <div class="w-10 h-10 flex items-center justify-center bg-blue-600 rounded-2xl p-1.5 shadow-sm">
                     <svg viewBox="0 0 200 200" class="w-full h-full text-emerald-200" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <!-- Planet body -->
                         <circle cx="100" cy="100" r="48" fill="currentColor" stroke="#ffffff" stroke-width="3"/>
-                        <!-- Saturn Ring Back -->
                         <path d="M 30 100 A 75 25 0 0 1 170 100" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
                         <path d="M 30 100 A 75 25 0 0 1 170 100" stroke="#f0fdf4" stroke-width="6" stroke-linecap="round" fill="none"/>
-                        <!-- Planet front half over ring -->
                         <path d="M 52 100 A 48 48 0 0 0 148 100" fill="currentColor"/>
-                        <!-- Saturn Ring Front -->
                         <path d="M 170 100 A 75 25 0 0 1 30 100" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
                         <path d="M 170 100 A 75 25 0 0 1 30 100" stroke="#f0fdf4" stroke-width="6" stroke-linecap="round" fill="none"/>
                     </svg>
@@ -204,7 +196,7 @@
         <!-- ================= HOME TAB ================= -->
         <div id="tab-home" class="space-y-10">
             
-            <!-- Hero Banner (Side-by-side: Tagline on Left, Plant Graphic on Right) -->
+            <!-- Hero Banner -->
             <section class="flex flex-col md:flex-row items-center justify-between gap-8 pt-4">
                 <div class="md:w-3/4 space-y-4">
                     <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
@@ -216,30 +208,18 @@
                 <!-- Plant Graphic SVG -->
                 <div class="md:w-1/4 flex justify-center md:justify-end py-2">
                     <svg class="w-36 h-36 sm:w-40 sm:h-40 transform hover:scale-105 transition-transform duration-500" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Opal Luna Labs growth illustration">
-                        <!-- Plant Pot Base -->
                         <path d="M 65 162 L 135 162 L 126 198 L 74 198 Z" fill="#1e293b" />
-                        <!-- Plant Pot Rim -->
                         <rect x="58" y="152" width="84" height="10" rx="1" fill="#4f46e5" />
-                        
-                        <!-- Main Stem -->
                         <rect x="97" y="48" width="6" height="104" rx="3" fill="#4f46e5" />
-
-                        <!-- Top-Left Leaf (Green, Pointed) -->
                         <path d="M 97 78 C 70 70 54 48 64 28 C 84 38 97 58 97 78 Z" fill="#2dd4bf" />
-
-                        <!-- Bottom-Left Leaf (Green, Pointed) -->
                         <path d="M 97 114 C 55 104 38 72 52 46 C 78 58 97 88 97 114 Z" fill="#10b981" />
-
-                        <!-- Top-Right Leaf (Light Purple, Pointed) -->
                         <path d="M 103 84 C 130 76 146 54 136 34 C 116 44 103 64 103 84 Z" fill="#818cf8" />
-
-                        <!-- Bottom-Right Leaf (Purple/Blue, Pointed) -->
                         <path d="M 103 132 C 145 120 162 86 148 62 C 122 76 103 104 103 132 Z" fill="#6366f1" />
                     </svg>
                 </div>
             </section>
 
-            <!-- Explanation Section (Fades into existence on scroll) -->
+            <!-- Explanation Section -->
             <section class="fade-in-section bg-white/60 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6">
                 <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900">
                     Simple Progressive Web Apps (PWAs) Built to Solve Everyday Problems
@@ -252,9 +232,69 @@
                 </p>
             </section>
 
+            <!-- Featured Applications Cards Section -->
+            <section class="space-y-6">
+                <!-- School Tasks Block -->
+                <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-slate-200/50 space-y-4">
+                    <h2 class="font-heading text-2xl font-bold text-slate-900">School Tasks</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        A dedicated platform built to help parents and students effortlessly organize daily homework, paste teacher notices from WhatsApp, track exam deadlines, and filter urgent tasks by child.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <button onclick="showTab('school-tasks')" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors">
+                            About School Tasks
+                        </button>
+                        <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
+                            <span>Visit School Tasks</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Machine Track Block -->
+                <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-slate-200/50 space-y-4">
+                    <h2 class="font-heading text-2xl font-bold text-slate-900">Machine Track</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        An intuitive web application structured to monitor equipment status, log runtime hours, record preventive maintenance checks, and track workshop operations without heavy ERP software.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <button onclick="showTab('machine-track')" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors">
+                            About Machine Track
+                        </button>
+                        <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
+                            <span>Visit Machine Track</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Practical Guides & Productivity Tips (Visible to Crawlers on Home) -->
+            <section class="fade-in-section bg-white/70 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6">
+                <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900">
+                    Practical Guides for Everyday Organization
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <article class="bg-slate-50/80 rounded-2xl p-6 border border-slate-200/60 space-y-3">
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-600">For Parents &amp; Students</span>
+                        <h3 class="font-heading text-xl font-bold text-slate-900">Organizing School WhatsApp Messages in 3 Minutes a Day</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Class WhatsApp groups often mix urgent assignment deadlines with dozens of parent replies. Instead of relying on memory or taking screenshots that get lost in your photo gallery, review school groups once every evening, copy the teacher's message, and capture it into a structured checklist sorted by due date and responsibility (Parent vs. Student).
+                        </p>
+                    </article>
+
+                    <article class="bg-slate-50/80 rounded-2xl p-6 border border-slate-200/60 space-y-3">
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">For Small Workshops</span>
+                        <h3 class="font-heading text-xl font-bold text-slate-900">Replacing Paper Logbooks with Lightweight Digital Tracking</h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            Paper machine registers are easy to misplace and hard to search when reviewing past breakdowns or runtime totals. Using a mobile-friendly PWA logbook lets operators and planners record shift hours, idle reasons, and routine maintenance checks immediately from any phone or shop-floor computer.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
             <!-- How to Install PWAs & Why Direct Web Installation Is Safe -->
             <section class="fade-in-section grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Simple Steps to Install on Mobile -->
                 <article class="bg-white/70 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-slate-200/50 space-y-4">
                     <div class="flex items-center gap-3">
                         <span class="w-10 h-10 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center">
@@ -275,7 +315,7 @@
                             </ol>
                         </div>
                         <div class="bg-slate-50/80 rounded-2xl p-4 border border-slate-200/60">
-                            <p class="font-bold text-slate-900 mb-1"><i class="fa-brands fa-apple text-slate-800 mr-1.5"></i> On iPhone & iPad (Safari)</p>
+                            <p class="font-bold text-slate-900 mb-1"><i class="fa-brands fa-apple text-slate-800 mr-1.5"></i> On iPhone &amp; iPad (Safari)</p>
                             <ol class="list-decimal list-inside space-y-1 text-slate-600">
                                 <li>Open the app URL in <strong>Safari</strong>.</li>
                                 <li>Tap the <strong>Share icon</strong> at the bottom of the screen.</li>
@@ -285,25 +325,24 @@
                     </div>
                 </article>
 
-                <!-- Why Installing Directly from the Web is Safe & Better -->
                 <article class="bg-white/70 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-slate-200/50 space-y-4">
                     <div class="flex items-center gap-3">
                         <span class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center">
                             <i class="fa-solid fa-shield-halved text-lg"></i>
                         </span>
-                        <h2 class="font-heading text-xl sm:text-2xl font-bold text-slate-900">Why Web PWAs Are Safe & Better</h2>
+                        <h2 class="font-heading text-xl sm:text-2xl font-bold text-slate-900">Why Web PWAs Are Safe &amp; Better</h2>
                     </div>
                     <p class="text-slate-600 leading-relaxed">
-                        Installing a Progressive Web App directly from the web is <strong>100% safe</strong> and offers clear advantages over traditional bulky mobile apps:
+                        Installing a Progressive Web App directly from the web is safe and offers clear advantages over traditional bulky mobile apps:
                     </p>
                     <ul class="space-y-3 text-sm sm:text-base text-slate-700">
                         <li class="flex items-start gap-2.5">
                             <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
-                            <span><strong>Strict Browser Security Sandbox:</strong> PWAs run inside your mobile browser's protected security sandbox over encrypted <strong>HTTPS</strong>. They cannot secretly access your phone's contacts, files, or system settings without your explicit permission.</span>
+                            <span><strong>Strict Browser Security Sandbox:</strong> PWAs run inside your mobile browser's protected security sandbox over encrypted <strong>HTTPS</strong>. They cannot access your phone's contacts, files, or system settings without your explicit permission.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
-                            <span><strong>Uses Almost Zero Phone Storage:</strong> Unlike traditional apps that consume hundreds of megabytes, a PWA takes only a fraction of a megabyte, keeping your phone fast.</span>
+                            <span><strong>Uses Minimal Phone Storage:</strong> Unlike traditional apps that consume hundreds of megabytes, a PWA takes only a fraction of a megabyte, keeping your phone fast.</span>
                         </li>
                         <li class="flex items-start gap-2.5">
                             <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
@@ -316,101 +355,80 @@
                     </ul>
                 </article>
             </section>
-
-            <!-- Featured Applications Cards Section -->
-            <section class="space-y-6">
-                <!-- School Tasks Block -->
-                <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-slate-200/50 space-y-4">
-                    <h2 class="font-heading text-2xl font-bold text-slate-900">School Tasks</h2>
-                    <p class="text-slate-600 leading-relaxed">
-                        A dedicated platform built to help students effortlessly organize homework, deadlines, and daily academic goals.
-                    </p>
-                    <div class="flex flex-wrap items-center gap-4 pt-2">
-                        <button onclick="showTab('school-tasks')" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors">
-                            About School Tasks
-                        </button>
-                        <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
-                            <span>Visit School Tasks</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Machine Track Block -->
-                <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 shadow-sm border border-slate-200/50 space-y-4">
-                    <h2 class="font-heading text-2xl font-bold text-slate-900">Machine Track</h2>
-                    <p class="text-slate-600 leading-relaxed">
-                        An application structured to monitor and log machine operations or device activities efficiently.
-                    </p>
-                    <div class="flex flex-wrap items-center gap-4 pt-2">
-                        <button onclick="showTab('machine-track')" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors">
-                            About Machine Track
-                        </button>
-                        <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors flex items-center gap-2">
-                            <span>Visit Machine Track</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-                        </a>
-                    </div>
-                </div>
-            </section>
         </div>
 
         <!-- ================= SCHOOL TASKS TAB ================= -->
         <div id="tab-school-tasks" class="hidden space-y-8">
-            <div class="space-y-3">
-                <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">School Tasks</h1>
-                <p class="text-xl font-medium text-blue-600">The one stop solution for parents and students.</p>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="space-y-2">
+                    <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">School Tasks</h1>
+                    <p class="text-xl font-medium text-blue-600">The one-stop homework &amp; deadline tracker for parents and students.</p>
+                </div>
+                <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors inline-flex items-center gap-2 shadow-sm self-start sm:self-auto">
+                    <span>Visit School Tasks</span>
+                    <i class="fa-solid fa-external-link text-xs"></i>
+                </a>
             </div>
 
             <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6">
                 <p class="text-lg text-slate-700 leading-relaxed">
-                    Welcome to School Tasks, your ultimate student companion designed to keep your academic life effortlessly organized. As part of our mission at Opal Luna Labs—Building a useful web. One website at a time—we created School Tasks to strip away unnecessary distraction and give you a clean, intuitive space to track homework, manage upcoming project deadlines, and stay on top of daily study goals.
+                    Welcome to <strong>School Tasks</strong>, your family's academic companion designed to keep daily schoolwork effortlessly organized. Built as part of our mission at Opal Luna Labs—<em>Building a useful web. One website at a time</em>—School Tasks removes clutter and gives parents and students a clean dashboard to capture teacher messages, track project deadlines, and stay ahead of exams.
                 </p>
-                <p class="text-lg text-slate-700 leading-relaxed">
-                    Whether you are managing multi-subject assignments or keeping tabs on weekly schedules, School Tasks breaks down your workload into clear, manageable steps so you never miss a deadline again.
-                </p>
-            </div>
-
-            <div class="space-y-4">
-                <div class="flex items-center justify-between">
-                    <h3 class="font-heading font-semibold text-lg text-slate-800">Interactive Preview</h3>
-                    <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors flex items-center gap-2 shadow-sm">
-                        <span>Visit School Tasks</span>
-                        <i class="fa-solid fa-external-link text-xs"></i>
-                    </a>
-                </div>
-                <div class="w-full h-[600px] rounded-3xl overflow-hidden border border-slate-200/80 bg-white shadow-sm">
-                    <iframe src="https://schooltasks.opallunalabs.in/" class="w-full h-full border-0" title="School Tasks Web Application"></iframe>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">1. Paste &amp; Parse Teacher Notices</h3>
+                        <p class="text-sm text-slate-600">Copy any homework or circular message from WhatsApp and paste it into School Tasks to automatically extract the subject, task type, priority, and due date.</p>
+                    </div>
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">2. Multi-Child Profiles</h3>
+                        <p class="text-sm text-slate-600">Manage separate task lists for each child in your family and switch between their schedules with one tap.</p>
+                    </div>
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">3. Parent vs. Student Responsibility</h3>
+                        <p class="text-sm text-slate-600">Filter tasks by <em>Urgent</em>, <em>Today</em>, <em>Parent</em> (buying supplies or signing forms), or <em>Student</em> homework.</p>
+                    </div>
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">4. Private &amp; Cloud Synced</h3>
+                        <p class="text-sm text-slate-600">School Tasks never reads your WhatsApp chats directly—only the text you paste is saved securely to your family account across devices.</p>
+                    </div>
                 </div>
             </div>
         </div>
 
         <!-- ================= MACHINE TRACK TAB ================= -->
         <div id="tab-machine-track" class="hidden space-y-8">
-            <div class="space-y-3">
-                <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">Machine Track</h1>
-                <p class="text-xl font-medium text-blue-600">Streamlined equipment monitoring & activity logging.</p>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="space-y-2">
+                    <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">Machine Track</h1>
+                    <p class="text-xl font-medium text-blue-600">Streamlined equipment monitoring &amp; activity logging.</p>
+                </div>
+                <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors inline-flex items-center gap-2 shadow-sm self-start sm:self-auto">
+                    <span>Visit Machine Track</span>
+                    <i class="fa-solid fa-external-link text-xs"></i>
+                </a>
             </div>
 
             <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6">
                 <p class="text-lg text-slate-700 leading-relaxed">
-                    Welcome to Machine Track, an intuitive logging tool engineered to keep system and equipment management simple and reliable. Built under our vision at Opal Luna Labs—Building a useful web. One website at a time—Machine Track strips away unnecessary complexity to give you a clear, centralized dashboard for tracking hardware activity, monitoring operational tasks, and logging routine maintenance.
+                    Welcome to <strong>Machine Track</strong>, an intuitive logging tool engineered to keep system and equipment management simple and reliable. Built under our vision at Opal Luna Labs—<em>Building a useful web. One website at a time</em>—Machine Track gives workshops and operations teams a clear, centralized dashboard for tracking hardware activity, monitoring job progress, and logging routine maintenance.
                 </p>
-                <p class="text-lg text-slate-700 leading-relaxed">
-                    Whether you need to record runtime hours, log system checks, or manage equipment statuses, Machine Track provides a fast, efficient interface that ensures your operations run smoothly without getting bogged down by complicated software.
-                </p>
-            </div>
-
-            <div class="space-y-4">
-                <div class="flex items-center justify-between">
-                    <h3 class="font-heading font-semibold text-lg text-slate-800">Interactive Preview</h3>
-                    <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-semibold transition-colors flex items-center gap-2 shadow-sm">
-                        <span>Visit Machine Track</span>
-                        <i class="fa-solid fa-external-link text-xs"></i>
-                    </a>
-                </div>
-                <div class="w-full h-[600px] rounded-3xl overflow-hidden border border-slate-200/80 bg-white shadow-sm">
-                    <iframe src="https://machinetrack.opallunalabs.in/" class="w-full h-full border-0" title="Machine Track Web Application"></iframe>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">1. Real-Time Equipment Status</h3>
+                        <p class="text-sm text-slate-600">Quickly view which machines are running, idle, or scheduled for preventive maintenance without digging through paper registers.</p>
+                    </div>
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">2. Runtime &amp; Shift Logging</h3>
+                        <p class="text-sm text-slate-600">Record daily runtime hours, operator notes, and job milestones in seconds from any mobile phone or desktop browser.</p>
+                    </div>
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">3. Maintenance History</h3>
+                        <p class="text-sm text-slate-600">Keep a searchable record of inspections, part replacements, and service checks to reduce unexpected downtime.</p>
+                    </div>
+                    <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60 space-y-1.5">
+                        <h3 class="font-heading font-bold text-slate-900">4. Lightweight PWA Design</h3>
+                        <p class="text-sm text-slate-600">Installs directly onto shop-floor phones or tablets with minimal storage usage and fast loading over mobile data.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -439,7 +457,7 @@
                         <p class="text-slate-600 text-sm">Works seamlessly across Android, iOS, Windows, Linux, and macOS via modern browsers.</p>
                     </div>
                     <div class="bg-slate-50/90 rounded-2xl p-5 border border-slate-200/60">
-                        <h3 class="font-heading font-bold text-slate-900 mb-1">3. Safe & Transparent</h3>
+                        <h3 class="font-heading font-bold text-slate-900 mb-1">3. Safe &amp; Transparent</h3>
                         <p class="text-slate-600 text-sm">Delivered over encrypted HTTPS with clear privacy practices and zero intrusive permissions.</p>
                     </div>
                 </div>
@@ -450,7 +468,7 @@
         <div id="tab-privacy" class="hidden space-y-8">
             <div class="space-y-3">
                 <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">Privacy Policy</h1>
-                <p class="text-sm font-medium text-slate-500">Last Updated: November 2026 | Effective for opallunalabs.in and subdomains</p>
+                <p class="text-sm font-medium text-slate-500">Last Updated: December 2026 | Effective for opallunalabs.in and subdomains</p>
             </div>
 
             <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6 text-slate-700 leading-relaxed">
@@ -458,22 +476,22 @@
                     At <strong>Opal Luna Labs</strong> (accessible from <strong>https://opallunalabs.in/</strong> and our web applications including <strong>schooltasks.opallunalabs.in</strong> and <strong>machinetrack.opallunalabs.in</strong>), safeguarding visitor privacy is a core priority. This Privacy Policy explains what information is collected, how it is used, and the choices available to you.
                 </p>
 
-                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">1. Information We Collect & Local Storage</h2>
+                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">1. Information We Collect &amp; Local Storage</h2>
                 <p>
                     Our public portal at <strong>opallunalabs.in</strong> can be browsed without creating an account or submitting personal details. When you use our Progressive Web Apps (PWAs), task entries, preferences, or operational logs may be stored locally on your device using browser storage (such as LocalStorage or IndexedDB) or securely synced if you voluntarily sign in to an app account. If you contact us directly via email, we receive your email address and the contents of your message solely to respond to your inquiry.
                 </p>
 
-                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">2. Log Files & Hosting Infrastructure</h2>
+                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">2. Log Files &amp; Hosting Infrastructure</h2>
                 <p>
                     Like standard websites, our hosting and content delivery providers automatically record basic technical logs—such as anonymized IP addresses, browser type, Internet Service Provider (ISP), date/time stamps, and referring pages—to maintain security, prevent abuse, and ensure reliable uptime.
                 </p>
 
-                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">3. Cookies, Web Beacons & Google AdSense</h2>
+                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">3. Cookies, Web Beacons &amp; Google AdSense</h2>
                 <p>
                     Opal Luna Labs uses cookies and similar browser technologies to improve user experience and support free access to our web tools through non-intrusive advertising.
                 </p>
                 <ul class="list-disc list-inside space-y-2 text-slate-600">
-                    <li><strong>Google AdSense & Third-Party Vendors:</strong> Google, as a third-party vendor, uses cookies (including the DoubleClick cookie) to serve ads on our site based on a user's prior visits to <strong>opallunalabs.in</strong> or other websites on the Internet.</li>
+                    <li><strong>Google AdSense &amp; Third-Party Vendors:</strong> Google, as a third-party vendor, uses cookies (including the DoubleClick cookie) to serve ads on our site based on a user's prior visits to <strong>opallunalabs.in</strong> or other websites on the Internet.</li>
                     <li><strong>Personalized Advertising Opt-Out:</strong> Users may opt out of personalized advertising by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline">Google Ads Settings</a> or by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline">www.aboutads.info</a>.</li>
                     <li><strong>Browser Cookie Controls:</strong> You can disable or clear cookies at any time through your individual browser settings.</li>
                 </ul>
@@ -488,7 +506,7 @@
                     Protecting children online is especially important to us. While tools like School Tasks help parents and students organize homework, Opal Luna Labs does not knowingly collect Personal Identifiable Information from children under the age of 13 without parental involvement. If you believe your child has provided personal information on our services, please contact us immediately so we can promptly remove such records.
                 </p>
 
-                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">6. Your Privacy Rights & Consent</h2>
+                <h2 class="font-heading text-xl font-bold text-slate-900 pt-2">6. Your Privacy Rights &amp; Consent</h2>
                 <p>
                     Depending on your jurisdiction (including GDPR, CCPA, and India's Digital Personal Data Protection Act), you have the right to request access to, correction of, or deletion of personal data you have shared with us. By using our website, you hereby consent to our Privacy Policy and agree to its terms.
                 </p>
@@ -498,8 +516,8 @@
         <!-- ================= TERMS & DISCLAIMER TAB ================= -->
         <div id="tab-terms" class="hidden space-y-8">
             <div class="space-y-3">
-                <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">Terms of Use & Disclaimer</h1>
-                <p class="text-sm font-medium text-slate-500">Last Updated: November 2026</p>
+                <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">Terms of Use &amp; Disclaimer</h1>
+                <p class="text-sm font-medium text-slate-500">Last Updated: December 2026</p>
             </div>
 
             <div class="bg-white/70 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6 text-slate-700 leading-relaxed">
@@ -518,12 +536,12 @@
                     All original branding, visual assets, text, user interface designs, and software code published by Opal Luna Labs are the intellectual property of Opal Luna Labs unless otherwise noted.
                 </p>
 
-                <h2 class="font-heading text-xl font-bold text-slate-900">4. General Disclaimer & Limitation of Liability</h2>
+                <h2 class="font-heading text-xl font-bold text-slate-900">4. General Disclaimer &amp; Limitation of Liability</h2>
                 <p>
                     All web applications and content on Opal Luna Labs are provided on an <strong>"as is" and "as available"</strong> basis without warranties of any kind, either express or implied. While we strive for accuracy, speed, and reliability, Opal Luna Labs shall not be held liable for any direct, indirect, or incidental loss—including data loss on local browser storage—arising from the use or inability to use our tools. Users are encouraged to keep independent backups of critical academic or industrial logs.
                 </p>
 
-                <h2 class="font-heading text-xl font-bold text-slate-900">5. External Links & Advertisements</h2>
+                <h2 class="font-heading text-xl font-bold text-slate-900">5. External Links &amp; Advertisements</h2>
                 <p>
                     Our website may contain links to external resources or display third-party advertisements (such as Google AdSense). Opal Luna Labs does not endorse and is not responsible for the content or practices of third-party websites.
                 </p>
@@ -589,7 +607,7 @@
                 <p class="font-medium text-slate-600">Building a useful web. One website at a time.</p>
             </div>
             <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-                <p>© <span id="year"></span> Opal Luna Labs. All rights reserved.</p>
+                <p>© <span id="year">2026</span> Opal Luna Labs. All rights reserved.</p>
                 <p>Safe, lightweight Progressive Web Apps (PWAs) for desktop &amp; mobile.</p>
             </div>
         </div>
@@ -598,7 +616,6 @@
     <!-- INTERACTION & ANIMATION SCRIPTS -->
     <script src="app.js"></script>
     <script>
-        // Extend tab switching dynamically so About, Privacy, Terms, and Contact tabs work seamlessly alongside app.js
         window.showTab = function(tabId) {
             document.querySelectorAll('[id^="tab-"]').forEach(tab => tab.classList.add('hidden'));
             document.querySelectorAll('[id^="nav-"]').forEach(btn => btn.classList.remove('nav-btn-active'));

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Tasks PWA | Parent &amp; Student Homework Tracker — Opal Luna Labs</title>
+    <meta name="description" content="Complete guide to School Tasks by Opal Luna Labs. Learn how parents and students turn teacher WhatsApp messages into organized homework checklists, filter urgent tasks, and install the PWA on mobile.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://opallunalabs.in/schooltasks.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['DM Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2986698560402465"
+     crossorigin="anonymous"></script>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-800 font-body flex flex-col">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/60">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-10 h-10 flex items-center justify-center bg-blue-600 rounded-2xl p-1.5 shadow-sm">
+                    <svg viewBox="0 0 200 200" class="w-full h-full text-emerald-200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="100" r="48" fill="currentColor" stroke="#ffffff" stroke-width="3"/>
+                        <path d="M 30 100 A 75 25 0 0 1 170 100" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
+                        <path d="M 52 100 A 48 48 0 0 0 148 100" fill="currentColor"/>
+                        <path d="M 170 100 A 75 25 0 0 1 30 100" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
+                    </svg>
+                </div>
+                <span class="font-heading font-bold text-lg text-slate-900">Opal Luna Labs</span>
+            </a>
+
+            <nav aria-label="Primary Navigation" class="flex items-center gap-2 sm:gap-4 flex-wrap justify-end">
+                <a href="index.html" class="px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700 hover:text-blue-600">Home</a>
+                <a href="schooltasks.html" class="px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-blue-600 bg-blue-50 border border-blue-200">School Tasks</a>
+                <a href="machinetrack.html" class="px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700 hover:text-blue-600">Machine Track</a>
+                <a href="guides.html" class="px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700 hover:text-blue-600">Guides</a>
+                <a href="contact.html" class="px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700 hover:text-blue-600">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-10 w-full space-y-10">
+
+        <!-- Title & Launch CTA -->
+        <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/70 space-y-5">
+            <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-100 text-blue-700">
+                Parent &amp; Student Productivity PWA
+            </span>
+            <h1 class="font-heading text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight">
+                School Tasks: Organize Homework &amp; Teacher Notices Without Stress
+            </h1>
+            <p class="text-lg text-slate-600 leading-relaxed">
+                School Tasks is a lightweight Progressive Web App built for busy parents and students. Instead of scrolling back through hundreds of unread messages in class WhatsApp groups every evening, you can turn teacher announcements into a clean, prioritized checklist in seconds.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full text-sm font-bold transition-colors inline-flex items-center gap-2 shadow-sm">
+                    <span>Open School Tasks App</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
+                <a href="guides.html#whatsapp-school-organization" class="px-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-full text-sm font-semibold transition-colors">
+                    Read Parent Organization Tips
+                </a>
+            </div>
+        </section>
+
+        <!-- Why We Built School Tasks -->
+        <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/70 space-y-4">
+            <h2 class="font-heading text-2xl font-bold text-slate-900">Why Families Need a Dedicated School Task Tracker</h2>
+            <p class="text-slate-700 leading-relaxed">
+                Most schools share daily homework, project instructions, exam timetables, material requests, and holiday circulars inside busy parent messaging groups. When a household has two children in different classes, important deadlines frequently get buried under parent replies, birthday wishes, and forwarded notices.
+            </p>
+            <p class="text-slate-700 leading-relaxed">
+                General to-do apps require typing every single detail manually—subject, due date, child's name, and priority—which takes too long after a busy workday. <strong>School Tasks</strong> solves this by combining smart message parsing with clear family-friendly filters so you know exactly what is due today, what is overdue, and what requires parent preparation versus independent student work.
+            </p>
+        </section>
+
+        <!-- Key Features -->
+        <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/70 space-y-6">
+            <h2 class="font-heading text-2xl font-bold text-slate-900">Core Features Built for Real Families</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70 space-y-2">
+                    <h3 class="font-heading font-bold text-lg text-slate-900"><i class="fa-solid fa-paste text-blue-600 mr-2"></i>1. One-Tap Message Capture</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Copy any teacher's message from WhatsApp and paste it into School Tasks. The built-in parser automatically detects the subject, task description, due date, task type (Homework, Project, Exam, or Bring Something), and priority level.
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70 space-y-2">
+                    <h3 class="font-heading font-bold text-lg text-slate-900"><i class="fa-solid fa-children text-emerald-600 mr-2"></i>2. Multi-Student Profiles</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Add profiles for each child with their name and class. Switch between students with a single tap from the top switcher pill so each child's subjects and deadlines stay completely separate.
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70 space-y-2">
+                    <h3 class="font-heading font-bold text-lg text-slate-900"><i class="fa-solid fa-filter text-indigo-600 mr-2"></i>3. Smart Status &amp; Role Filters</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        View live counters for <strong>Overdue</strong>, <strong>Due Today</strong>, <strong>This Week</strong>, and <strong>Completed</strong> tasks. Filter tasks by <em>Urgent</em>, <em>Today</em>, <em>Parent</em> (e.g., buying chart paper or signing a diary), or <em>Student</em>.
+                    </p>
+                </div>
+                <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70 space-y-2">
+                    <h3 class="font-heading font-bold text-lg text-slate-900"><i class="fa-solid fa-cloud-arrow-up text-amber-600 mr-2"></i>4. Cloud Sync &amp; Offline Access</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Both parents can sign in to the same family account from their own phones so completed homework updates everywhere. Cached core files let you check saved tasks even when mobile signal drops.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step-by-Step Getting Started -->
+        <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/70 space-y-4">
+            <h2 class="font-heading text-2xl font-bold text-slate-900">How to Get Started in 3 Minutes</h2>
+            <ol class="list-decimal list-inside space-y-3 text-slate-700 leading-relaxed">
+                <li><strong>Open the App:</strong> Visit <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-semibold hover:underline">schooltasks.opallunalabs.in</a> in Chrome (Android/Desktop) or Safari (iPhone/iPad).</li>
+                <li><strong>Install to Home Screen:</strong> Tap <em>Install</em> on the banner (or use your browser's <em>Add to Home Screen</em> option) for full-screen access.</li>
+                <li><strong>Create a Family Account &amp; Add Students:</strong> Sign up with your email, open <em>Manage Students</em> in the bottom navigation bar, and add your child's name and class.</li>
+                <li><strong>Paste Your First Teacher Notice:</strong> Tap the clipboard button, paste a homework message from WhatsApp, confirm the extracted date and subject, and save.</li>
+            </ol>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/70 space-y-4">
+            <h2 class="font-heading text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+            <div class="space-y-3">
+                <details class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70" open>
+                    <summary class="font-bold text-slate-900 cursor-pointer">Does School Tasks read my private WhatsApp chats automatically?</summary>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        No. For your family's privacy and security, School Tasks never accesses WhatsApp or other apps directly. Only the specific message text you manually copy and paste into the app is processed.
+                    </p>
+                </details>
+                <details class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70">
+                    <summary class="font-bold text-slate-900 cursor-pointer">Is School Tasks free to use?</summary>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Yes, School Tasks is completely free for parents and students, supported by non-intrusive display advertising.
+                    </p>
+                </details>
+                <details class="bg-slate-50 rounded-2xl p-5 border border-slate-200/70">
+                    <summary class="font-bold text-slate-900 cursor-pointer">Can both parents share the same task list?</summary>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Yes. Simply log in using the same family email and password on both parents' phones so newly added tasks and checked-off items stay synchronized.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-auto border-t border-slate-200/60 bg-white">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col gap-4 text-sm text-slate-500">
+            <div class="flex flex-wrap items-center justify-center sm:justify-between gap-4 border-b border-slate-200/60 pb-4">
+                <div class="flex flex-wrap items-center gap-4 sm:gap-6 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-blue-600">Home</a>
+                    <a href="schooltasks.html" class="hover:text-blue-600">School Tasks</a>
+                    <a href="machinetrack.html" class="hover:text-blue-600">Machine Track</a>
+                    <a href="guides.html" class="hover:text-blue-600">Guides</a>
+                    <a href="privacy-policy.html" class="hover:text-blue-600">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-blue-600">Terms &amp; Disclaimer</a>
+                    <a href="contact.html" class="hover:text-blue-600">Contact Us</a>
+                </div>
+                <p class="font-medium text-slate-600">Building a useful web. One website at a time.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+                <p>© 2026 Opal Luna Labs. All rights reserved.</p>
+                <p>Contact: <a href="mailto:opallunalabs@gmail.com" class="text-blue-600 hover:underline">opallunalabs@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

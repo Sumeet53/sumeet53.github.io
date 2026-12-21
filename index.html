@@ -706,21 +706,21 @@
 
     </main>
 
-    <!-- FOOTER -->
+   <!-- FOOTER -->
     <footer class="mt-auto border-t border-slate-200/50 bg-white/40 backdrop-blur-md">
         <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col gap-4 text-sm text-slate-500">
             <div class="flex flex-wrap items-center justify-center sm:justify-between gap-4 border-b border-slate-200/50 pb-4">
-                <div class="flex flex-wrap items-center gap-4 sm:gap-6 font-medium text-slate-600">
-                    <button onclick="showTab('home')" class="hover:text-blue-600 transition-colors">Home</button>
-                    <button onclick="showTab('about')" class="hover:text-blue-600 transition-colors">About Us</button>
-                    <button onclick="showTab('privacy')" class="hover:text-blue-600 transition-colors">Privacy Policy</button>
-                    <button onclick="showTab('terms')" class="hover:text-blue-600 transition-colors">Terms &amp; Disclaimer</button>
-                    <button onclick="showTab('contact')" class="hover:text-blue-600 transition-colors">Contact Us</button>
-                </div>
+                <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-4 sm:gap-6 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-blue-600 transition-colors">Home</a>
+                    <a href="about.html" class="hover:text-blue-600 transition-colors">About Us</a>
+                    <a href="privacy.html" class="hover:text-blue-600 transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-blue-600 transition-colors">Terms &amp; Disclaimer</a>
+                    <a href="contact.html" class="hover:text-blue-600 transition-colors">Contact Us</a>
+                </nav>
                 <p class="font-medium text-slate-600">Building a useful web. One website at a time.</p>
             </div>
             <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-                <p>© <span id="year">2026</span> Opal Luna Labs. All rights reserved.</p>
+                <p>© <span id="year"></span> Opal Luna Labs. All rights reserved.</p>
                 <p>Safe, lightweight Progressive Web Apps (PWAs) for desktop &amp; mobile.</p>
             </div>
         </div>

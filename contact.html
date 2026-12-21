@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Opal Luna Labs</title>
+    <meta name="description" content="Contact Opal Luna Labs for support, feedback, or privacy inquiries regarding opallunalabs.in, School Tasks, and Machine Track.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://opallunalabs.in/contact.html">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Montserrat', 'Plus Jakarta Sans', 'sans-serif'],
+                        body: ['DM Sans', 'Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @keyframes subtleGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animated-bg {
+            background: linear-gradient(-45deg, #f8fafc, #eef2ff, #f0f9ff, #f3e8ff, #f8fafc);
+            background-size: 300% 300%;
+            animation: subtleGradient 16s ease infinite;
+        }
+        .nav-btn {
+            transition: transform 0.2s ease, color 0.2s ease, outline 0.2s ease;
+        }
+        .nav-btn:hover {
+            transform: scale(1.05);
+            color: #2563eb !important;
+        }
+        .nav-btn-active {
+            outline: 2px solid #2563eb;
+            outline-offset: 2px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="animated-bg min-h-screen text-slate-800 font-body flex flex-col transition-colors duration-300">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/70 backdrop-blur-md border-b border-slate-200/50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 text-left">
+                <div class="w-10 h-10 flex items-center justify-center bg-blue-600 rounded-2xl p-1.5 shadow-sm">
+                    <svg viewBox="0 0 200 200" class="w-full h-full text-emerald-200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="100" r="48" fill="currentColor" stroke="#ffffff" stroke-width="3"/>
+                        <path d="M 30 100 A 75 25 0 0 1 170 100" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
+                        <path d="M 30 100 A 75 25 0 0 1 170 100" stroke="#f0fdf4" stroke-width="6" stroke-linecap="round" fill="none"/>
+                        <path d="M 52 100 A 48 48 0 0 0 148 100" fill="currentColor"/>
+                        <path d="M 170 100 A 75 25 0 0 1 30 100" stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none"/>
+                        <path d="M 170 100 A 75 25 0 0 1 30 100" stroke="#f0fdf4" stroke-width="6" stroke-linecap="round" fill="none"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-heading font-bold text-lg tracking-tight block leading-tight text-slate-900">Opal Luna Labs</span>
+                </div>
+            </a>
+
+            <nav aria-label="Primary Navigation" class="flex items-center gap-1 sm:gap-3 flex-wrap justify-end">
+                <a href="index.html" class="nav-btn px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700">Home</a>
+                <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="nav-btn px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700">School Tasks</a>
+                <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="nav-btn px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700">Machine Track</a>
+                <a href="about.html" class="nav-btn px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700">About Us</a>
+                <a href="contact.html" class="nav-btn nav-btn-active px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-slate-700">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow max-w-5xl mx-auto px-6 py-10 w-full space-y-8">
+        <div class="space-y-3">
+            <h1 class="font-heading text-4xl sm:text-5xl font-extrabold text-slate-900">Contact Us</h1>
+            <p class="text-xl font-medium text-blue-600">Questions, feedback, or support for Opal Luna Labs PWAs.</p>
+        </div>
+
+        <section class="bg-white/70 backdrop-blur-md rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/50 space-y-6 text-slate-700 leading-relaxed">
+            <p class="text-lg">
+                We welcome bug reports, feature suggestions, privacy inquiries, and general questions regarding <strong>opallunalabs.in</strong>, <strong>School Tasks</strong>, and <strong>Machine Track</strong>.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-50/90 rounded-2xl p-6 border border-slate-200/60 space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-2">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h2 class="font-heading text-lg font-bold text-slate-900">Email Support</h2>
+                    <p class="text-sm text-slate-600">For general inquiries, app feedback, or privacy requests:</p>
+                    <p class="font-semibold text-blue-600">
+                        <a href="mailto:opallunalabs@gmail.com" class="hover:underline">opallunalabs@gmail.com</a>
+                    </p>
+                </div>
+
+                <div class="bg-slate-50/90 rounded-2xl p-6 border border-slate-200/60 space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-2">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h2 class="font-heading text-lg font-bold text-slate-900">Official Web Properties</h2>
+                    <ul class="text-sm text-slate-600 space-y-1">
+                        <li><strong>Main Hub:</strong> <a href="https://opallunalabs.in/" class="text-blue-600 hover:underline">opallunalabs.in</a></li>
+                        <li><strong>School Tasks PWA:</strong> <a href="https://schooltasks.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">schooltasks.opallunalabs.in</a></li>
+                        <li><strong>Machine Track PWA:</strong> <a href="https://machinetrack.opallunalabs.in/" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">machinetrack.opallunalabs.in</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="text-sm text-slate-500">
+                We aim to review and respond to all legitimate support and compliance emails within 2 to 3 business days.
+            </p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="mt-auto border-t border-slate-200/50 bg-white/40 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col gap-4 text-sm text-slate-500">
+            <div class="flex flex-wrap items-center justify-center sm:justify-between gap-4 border-b border-slate-200/50 pb-4">
+                <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-4 sm:gap-6 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-blue-600 transition-colors">Home</a>
+                    <a href="about.html" class="hover:text-blue-600 transition-colors">About Us</a>
+                    <a href="privacy.html" class="hover:text-blue-600 transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-blue-600 transition-colors">Terms &amp; Disclaimer</a>
+                    <a href="contact.html" class="text-blue-600 font-semibold transition-colors">Contact Us</a>
+                </nav>
+                <p class="font-medium text-slate-600">Building a useful web. One website at a time.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+                <p>© <span id="year"></span> Opal Luna Labs. All rights reserved.</p>
+                <p>Safe, lightweight Progressive Web Apps (PWAs) for desktop &amp; mobile.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -20,12 +20,14 @@
       ]
     }
   }
-  [{
+  [
+    {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
         "package_name": "in.opallunalabs.twa",
         "sha256_cert_fingerprints": ["AF:5E:F8:28:F8:1B:3C:8F:3B:0C:4D:B8:79:A9:1F:F8:CC:A8:F6:EA:04:1D:3B:C3:7B:76:FC:F2:84:CD:36:45"]
       }
-    }]
+    }
+  ]
 ]

@@ -35,7 +35,7 @@ document.addEventListener('keydown', (e) => {
 // 2. TAB SWITCHING LOGIC
 // ==========================================
 function showTab(tabId) {
-    ['home', 'school-tasks', 'machine-track'].forEach((id) => {
+    ['home', 'school-tasks', 'machine-track', 'paperfold'].forEach((id) => {
         const tab = document.getElementById(`tab-${id}`);
         const navBtn = document.getElementById(`nav-${id}`);
         if (tab) tab.classList.add('hidden');
